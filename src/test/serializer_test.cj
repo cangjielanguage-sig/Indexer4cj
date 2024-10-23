@@ -27,8 +27,8 @@ public class SerializerTest {
     
     @AfterAll
     func removeFile() {
-        if (File.exists(filePath)) {
-            File.delete(filePath)
+        if (exists(filePath)) {
+            remove(filePath)
         }
     }
 }
