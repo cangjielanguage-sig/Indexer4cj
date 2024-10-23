@@ -121,7 +121,7 @@ public class IndexerTest {
 
         @Assert(index.isSave(this.filePath),true)
 
-        @Assert(File.exists(this.filePath),true)
+        @Assert(exists(this.filePath),true)
 
         @Assert(index.isLoad(this.filePath),true)
 
@@ -164,8 +164,8 @@ public class IndexerTest {
 
     @AfterAll
     public func removeFile() {
-        if (File.exists(this.filePath)) {
-            File.delete(this.filePath)
+        if (exists(this.filePath)) {
+            remove(this.filePath)
         }
     }
 }

@@ -8,7 +8,7 @@ import encoding.json.*
 
 public class Serializer {
     public func serializing(filePath: String, t: DataModel): Unit {
-        if (!File.exists(filePath)) {
+        if (!exists(filePath)) {
             File.create(filePath)
         }
         let file = File(filePath, Open(false, true))
@@ -21,7 +21,7 @@ public class Serializer {
         }
     }
     public func deSerializing(filePath: String): DataModel {
-        if (!File.exists(filePath)) {
+        if (!exists(filePath)) {
             throw FSException("Not find the file")
         } else {
             try {
